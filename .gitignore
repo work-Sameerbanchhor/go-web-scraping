@@ -1,0 +1,21 @@
+# User specified exclusions
+*.py
+*.png
+*.txt
+
+# OS & Environment
+.DS_Store
+Thumbs.db
+
+# Python & Virtual Envs
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+
+# IDE & OS Artifacts
+.vscode/
+.idea/
+*.log
